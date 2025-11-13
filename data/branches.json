@@ -1,0 +1,37 @@
+[
+  {
+    "id": "GF001",
+    "name": "GoodFoods Indiranagar",
+    "location": "Indiranagar, Bangalore",
+    "cuisine": "Italian, Continental",
+    "seating_capacity": 40
+  },
+  {
+    "id": "GF002",
+    "name": "GoodFoods Koramangala",
+    "location": "Koramangala, Bangalore",
+    "cuisine": "North Indian, Chinese",
+    "seating_capacity": 60
+  },
+  {
+    "id": "GF003",
+    "name": "GoodFoods Whitefield",
+    "location": "Whitefield, Bangalore",
+    "cuisine": "Continental, Mexican",
+    "seating_capacity": 50
+  },
+  {
+    "id": "GF004",
+    "name": "GoodFoods MG Road",
+    "location": "MG Road, Bangalore",
+    "cuisine": "South Indian, Fusion",
+    "seating_capacity": 45
+  },
+  {
+    "id": "GF005",
+    "name": "GoodFoods HSR Layout",
+    "location": "HSR Layout, Bangalore",
+    "cuisine": "Italian, Indian, Chinese",
+    "seating_capacity": 55
+  }
+]
